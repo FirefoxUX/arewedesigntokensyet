@@ -1,13 +1,13 @@
 {
   "sourceRepo": "mozilla-firefox/firefox",
   "originUrl": "https://github.com/mozilla-firefox/firefox",
-  "revision": "dbe4d1b847367436e328db5201e17d1134fbc7bf",
-  "revisionDate": "2026-12-07T22:48:30Z",
+  "revision": "79ef9b8f93e4522d4c0984b37e54ece74c0795d4",
+  "revisionDate": "2026-12-09T01:19:40Z",
   "branch": "main",
   "paths": [
     "tools/lint/stylelint/stylelint-plugin-mozilla",
     "toolkit/themes/shared/design-system/dist/tokens-table.mjs",
     "toolkit/themes/shared/design-system/dist/semantic-categories.mjs"
   ],
-  "syncedAt": "2026-12-08T07:12:51.542Z"
+  "syncedAt": "2026-12-09T07:15:32.491Z"
 }
