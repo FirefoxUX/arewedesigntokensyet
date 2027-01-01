@@ -39,5 +39,11 @@
     "percentage": 45.79,
     "delta": 0.7,
     "gitRevision": "229b0fef85ef8368b75234ec925db75fa0d1c2ad"
+  },
+  {
+    "date": "2027-01-01",
+    "percentage": 45.93,
+    "delta": 0.14,
+    "gitRevision": "34584aaaffc35358be189d67cf7fea3064e4da8d"
   }
 ]
